@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "projets": [
+    { "nom": "roue", "url": "https://mrjiop96.github.io/roue-des-gages/?v=2", "actif": true, "x": 1240, "y": 330, "largeur": 640, "hauteur": 720, "remonte": 180 },
+    { "nom": "cartes", "url": "https://mrjiop96.github.io/cartes-psykerz/", "actif": true, "x": 40, "y": 570, "largeur": 900, "hauteur": 480, "remonte": 180 },
+    { "nom": "duel", "url": "https://mrjiop96.github.io/duel-de-chefs/live.html", "actif": true, "x": 0, "y": 680, "largeur": 1920, "hauteur": 400 }
+  ]
+}

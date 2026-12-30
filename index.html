@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Écran du stream</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: transparent; }
+  #ecran { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+  iframe { position: absolute; border: 0; background: transparent; }
+  .essai { background: linear-gradient(#3f78b8 0 30%, #e9b98a 52%, #b5522a 53%, #6e2a17); }
+  #lancer { position: fixed; left: 24px; bottom: 24px; padding: 14px 20px; border: 0; border-radius: 8px; background: #FFB224; color: #1B0B30; font: 700 18px Bahnschrift, sans-serif; cursor: pointer; }
+  #lancer:focus-visible { outline: 4px solid #7A35D6; outline-offset: 2px; }
+</style>
+</head>
+<body>
+<div id="ecran"></div>
+<script src="ecran.js"></script>
+</body>
+</html>
